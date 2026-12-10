@@ -251,7 +251,5 @@ Qiitaでコード付き解説も公開しています: https://qiita.com/sescore
 ---
 
 この記事は、フリーランス向け案件サイト「FreelanceDB」（合同会社Radineer）の運営者が書きました。
-コンサル・PMO領域の非公開案件を扱っており、希望条件を登録いただいた方に個別にご連絡しています。
-
-[希望条件を登録する](https://radineer.asia/freelance/register?utm_source=zenn&utm_medium=article&utm_campaign=claude-code%E3%83%BBgithub-copilot%E3%83%BBcursor%E3%81%AE%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3%E6%AF%94%E8%BC%83-%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E5%9E%8Bai%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%84)
+生成AIを使う業務委託の案件は、[生成AIのフリーランス案件](https://radineer.asia/freelance/search?q=%E7%94%9F%E6%88%90AI&utm_source=zenn&utm_medium=article&utm_campaign=claude-code%E3%83%BBgithub-copilot%E3%83%BBcursor%E3%81%AE%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3%E6%AF%94%E8%BC%83-%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E5%9E%8Bai%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%84) にまとめています。
 

@@ -129,7 +129,5 @@ Qiitaでコード付き解説も公開しています: https://qiita.com/sescore
 ---
 
 この記事は、フリーランス向け案件サイト「FreelanceDB」（合同会社Radineer）の運営者が書きました。
-コンサル・PMO領域の非公開案件を扱っており、希望条件を登録いただいた方に個別にご連絡しています。
-
-[希望条件を登録する](https://radineer.asia/freelance/register?utm_source=zenn&utm_medium=article&utm_campaign=openclaw%E3%81%A79%E4%BD%93%E3%81%AEai%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E7%B5%8C%E5%96%B6os%E3%82%92%E4%BD%9C%E3%81%A3%E3%81%9F%E8%A9%B1-%E8%A8%AD%E5%AE%9A%E3%81%A8%E6%A8%A9%E9%99%90%E8%A8%AD%E8%A8%88%E3%82%92%E5%85%A8%E5%85%AC%E9%96%8B)
+自分のスキルだと月いくらになるかは、[スキル別の単価の目安](https://radineer.asia/freelance/calculator?utm_source=zenn&utm_medium=article&utm_campaign=openclaw%E3%81%A79%E4%BD%93%E3%81%AEai%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E7%B5%8C%E5%96%B6os%E3%82%92%E4%BD%9C%E3%81%A3%E3%81%9F%E8%A9%B1-%E8%A8%AD%E5%AE%9A%E3%81%A8%E6%A8%A9%E9%99%90%E8%A8%AD%E8%A8%88%E3%82%92%E5%85%A8%E5%85%AC%E9%96%8B) で掲載中の案件の集計から確かめられます。
 

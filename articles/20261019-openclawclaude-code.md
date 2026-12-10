@@ -155,7 +155,5 @@ Qiitaでコード付き解説も公開しています: https://qiita.com/sescore
 ---
 
 この記事は、フリーランス向け案件サイト「FreelanceDB」（合同会社Radineer）の運営者が書きました。
-コンサル・PMO領域の非公開案件を扱っており、希望条件を登録いただいた方に個別にご連絡しています。
-
-[希望条件を登録する](https://radineer.asia/freelance/register?utm_source=zenn&utm_medium=article&utm_campaign=openclaw-claude-code%E5%AE%9F%E8%B7%B5-%E6%80%9D%E8%80%83%E3%83%BB%E8%A8%98%E6%86%B6%E3%81%A8%E5%AE%9F%E8%A1%8C%E3%82%92%E5%88%86%E9%9B%A2%E3%81%99%E3%82%8B%E3%83%8F%E3%83%BC%E3%83%8D%E3%82%B9%E8%A8%AD%E8%A8%88%E8%A1%93)
+自分のスキルだと月いくらになるかは、[スキル別の単価の目安](https://radineer.asia/freelance/calculator?utm_source=zenn&utm_medium=article&utm_campaign=openclaw-claude-code%E5%AE%9F%E8%B7%B5-%E6%80%9D%E8%80%83%E3%83%BB%E8%A8%98%E6%86%B6%E3%81%A8%E5%AE%9F%E8%A1%8C%E3%82%92%E5%88%86%E9%9B%A2%E3%81%99%E3%82%8B%E3%83%8F%E3%83%BC%E3%83%8D%E3%82%B9%E8%A8%AD%E8%A8%88%E8%A1%93) で掲載中の案件の集計から確かめられます。
 
