@@ -1,5 +1,5 @@
 ---
-title: "【2026年12月】AIコーディングツール5つの技術比較｜Claude Code・Copilot・Cursor・Windsurf・Codeium"
+title: "【2026年12月】AIコーディングツール5つの比較｜Claude Code・Copilot・Cursor・Windsurfほか"
 emoji: "🤖"
 type: "tech"
 topics: ["ai", "claude", "github", "cursor", "mcp"]
